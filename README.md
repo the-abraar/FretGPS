@@ -2,7 +2,7 @@
 
 **A positioning system for your fretboard.** You play, and your phone shows which string and fret every note came from, how far you bent it, and which strings you muted, as a live animated fret map.
 
-![String-ID smart pickup: concept overview](docs/images/string-id-overview.png)
+![String-ID smart pickup: concept overview](docs/images/string-id-overview.webp)
 
 > Status (2026-10-24): idea stage. The phone-only experiment works and has been measured. Hardware has not been started. The plan, with exit criteria for each phase, is in **[docs/PLAN.md](docs/PLAN.md)**.
 
@@ -54,7 +54,7 @@ Full write-up, recording protocol and next experiments: **[docs/phone-audio-expe
 
 ## The hardware concept: String-ID clip
 
-![String-ID smart pickup poster](docs/images/string-id-poster.png)
+![String-ID smart pickup poster](docs/images/string-id-poster.webp)
 
 ```mermaid
 flowchart LR
